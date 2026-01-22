@@ -4,7 +4,11 @@
   "title": "Pomodoro Timer",
   "description": "Pomodoro timer with menu bar display and Slack integration for status updates and DND",
   "icon": "extension-icon.png",
-  "author": "raycast",
+  "author": {
+    "name": "Chirag Chadha",
+    "email": "chiragkchadha@gmail.com",
+    "url": "https://chirag.nyc"
+  },
   "categories": ["Productivity"],
   "license": "MIT",
   "commands": [
